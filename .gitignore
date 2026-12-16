@@ -1,0 +1,8 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+*.pcap
+*.log
+~$*.docx
+"@ | Out-File -FilePath .gitignore -Encoding utf8 -Append
