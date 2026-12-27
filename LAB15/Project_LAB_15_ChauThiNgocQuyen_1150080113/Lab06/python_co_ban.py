@@ -5,7 +5,7 @@ print("ten bai:", ten_bai)
 print(f"Cong web: {cong}")
 
 #2. Điều kiện if / elif / else
-duong_dan = "/admin"
+duong_dan = "/"
 if duong_dan == "/":
     print("Day la trang chu")
 elif duong_dan == "/admin": print ("Day la trang quan tri")
